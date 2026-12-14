@@ -1,4 +1,4 @@
-# See Travels
+# Sea Travels
 
 A C++ console application for managing sea travels departing from the Port of Varna.
 
