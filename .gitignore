@@ -1,0 +1,42 @@
+# Compiled output
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.dll
+*.exp
+
+# Build directories
+build/
+bin/
+obj/
+x64/
+Debug/
+Release/
+cmake-build-*/
+out/
+
+# Visual Studio caches
+.vs/
+*.suo
+*.user
+*.vssettings
+*.vcxproj.user
+*.vcxproj.filters.user
+
+# Other IDE / editor caches
+.idea/
+.vscode/
+*.depend
+*.layout
+*.cache
+
+# Temporary and backup files
+*.tmp
+*.bak
+*~
+Thumbs.db
+desktop.ini
